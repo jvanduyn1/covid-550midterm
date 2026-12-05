@@ -1,4 +1,4 @@
-# DATA 550 Midterm Project -  CDC SARS-CoV2 wastewater surveillance
+# DATA 550 Midterm Project - CDC SARS-CoV2 wastewater surveillance
 
 This project aims to analyze temporal and spatial trends in CDC SARS-CoV2 wastewater surveillance in Georgia. We aim to create a reproducible workflow where a user can efficiently generate descriptive statistics and an informative figure from the data.
 
@@ -58,6 +58,6 @@ To build the report, the user may first run `make clean` in the terminal to remo
 
 # Config and Report
 
-`config.yml`  allows users to knit the final report as .html or .pdf based on the selected configuration parameter. The configuration file will also allow users to adjust data parameters, such as the sampling locations included or the range of possible dates, which will change the data summarized and presented in the final report.
+`config.yml` allows users to knit the final report as .html or .pdf based on the selected configuration parameter. The configuration file will also allow users to adjust data parameters, such as the sampling locations included or the range of possible dates, which will change the data summarized and presented in the final report.
 
 R Markdown chunk options in `report.Rmd` allow the generation of a “development” version of the report that displays the underlying code with the corresponding tables, figures, and written interpretations and a “final” version that hides the code but keeps the results.
