@@ -1,0 +1,30 @@
+---
+title: "R Markdown for DATA 550 Midterm Project - CDC SARS-CoV2 wastewater surveillance"
+author: "Joseph Van Duyn, Anthony Fisher, Natalie Rivas"
+output: html_document
+---
+```{r, here-i-am, include = FALSE}
+here::i_am(
+  "report.Rmd"
+)
+```
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(warning = FALSE, message = FALSE)
+```
+
+# Table
+
+We generate our table.
+
+```{r, load-table}
+readRDS("output/table1_summary.rds")
+```
+
+# Figure
+
+We generate our figure.
+
+```{r, load-figure}
+knitr::include_graphics("output/figure1.png")
+```
