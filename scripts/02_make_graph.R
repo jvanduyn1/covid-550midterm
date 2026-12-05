@@ -1,4 +1,4 @@
-here::i_am('scripts/make_graph.R')
+here::i_am('scripts/02_make_graph.R')
 
 library(tidyverse)
 library(ggplot2)
