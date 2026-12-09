@@ -53,8 +53,16 @@ The user must have:
   - `tidyverse`
 
   - `renv`
+  
+# Package Installation
 
-To build the report, the user may first run `make clean` in the terminal to remove any lingering output files. Then, they may run `make`.
+To install the required R packages and synchronize the project environment, open the project in RStudio and run the following command in the R Console:
+
+```r
+renv::restore()
+```
+
+This restores the package versions specified in the project's `renv.lock` file.
 
 # Config and Report
 
