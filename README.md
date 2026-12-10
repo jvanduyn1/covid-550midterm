@@ -54,9 +54,6 @@ The user must have:
 
   - `renv`
   
-# Package Installation
-
-<<<<<<< HEAD
 # Package Environment and Report Generation
 
 ## Synchronizing the Package Environment
