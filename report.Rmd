@@ -3,14 +3,23 @@ title: "R Markdown for DATA 550 Midterm Project - CDC SARS-CoV2 wastewater surve
 author: "Joseph Van Duyn, Anthony Fisher, Natalie Rivas"
 output: html_document
 ---
-```{r, here-i-am, include = FALSE}
+```{r, here-i-am}
 here::i_am(
   "report.Rmd"
 )
 ```
 
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(warning = FALSE, message = FALSE)
+```{r setup}
+WHICH_CONFIG <- Sys.getenv("WHICH_CONFIG")
+config_list <- config::get(
+  config = WHICH_CONFIG
+)
+
+knitr::opts_chunk$set(
+  echo = config_list$include_code,
+  warning = config_list$include_code,
+  message = config_list$include_code
+)
 ```
 
 # Table
