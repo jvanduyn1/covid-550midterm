@@ -53,8 +53,30 @@ The user must have:
   - `tidyverse`
 
   - `renv`
+  
+# Package Environment and Report Generation
 
-To build the report, the user may first run `make clean` in the terminal to remove any lingering output files. Then, they may run `make`.
+## Synchronizing the Package Environment
+
+To ensure reproducibility, this project uses `renv` to manage R package dependencies. To synchronize your local R environment with the packages and versions recorded in the project's `renv.lock` file, run:
+
+```bash
+make install
+```
+
+This command restores the required R packages and their specified versions.
+
+## Generating the Report
+
+Once the package environment has been restored, generate the HTML report by running:
+
+```bash
+make report.html
+```
+
+This command executes the report generation process and produces the compiled HTML report.
+
+Running these commands in order ensures that the required package dependencies are installed before the report is generated.
 
 # Config and Report
 
