@@ -15,6 +15,10 @@ config_list <- config::get(
   config = WHICH_CONFIG
 )
 
+if (WHICH_CONFIG == "") {
+  WHICH_CONFIG <- "default"
+}
+
 knitr::opts_chunk$set(
   echo = config_list$include_code,
   warning = config_list$include_code,

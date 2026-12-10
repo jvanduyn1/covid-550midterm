@@ -3,6 +3,11 @@ here::i_am(
 )
 
 WHICH_CONFIG <- Sys.getenv("WHICH_CONFIG")
+
+if (WHICH_CONFIG == "") {
+  WHICH_CONFIG <- "default"
+}
+
 config_list <- config::get(
   config = WHICH_CONFIG
 )

@@ -66,20 +66,22 @@ make install
 
 This command restores the required R packages and their specified versions.
 
-## Generating the Report
+## Config and Generating the Report
 
-Once the package environment has been restored, generate the HTML report by running:
+`config.yml` controls whether `report.Rmd` renders a default version (`report_default.html`) that hides the R code, while the development version (`report_dev.html`) displays the code alongside the results.
+
+To generate the default version (code hidden), run:
 
 ```bash
-make report.html
+export WHICH_CONFIG=default
+make
 ```
+Running `make` without setting `WHICH_CONFIG` will use `default`.
 
-This command executes the report generation process and produces the compiled HTML report.
+To generate the development version (code shown), run:
 
-Running these commands in order ensures that the required package dependencies are installed before the report is generated.
-
-# Config and Report
-
-`config.yml` allows users to knit the final report as .html or .pdf based on the selected configuration parameter. The configuration file will also allow users to adjust data parameters, such as the sampling locations included or the range of possible dates, which will change the data summarized and presented in the final report.
-
-R Markdown chunk options in `report.Rmd` allow the generation of a “development” version of the report that displays the underlying code with the corresponding tables, figures, and written interpretations and a “final” version that hides the code but keeps the results.
+```bash
+export WHICH_CONFIG=dev
+make
+```
+`make` executes the report generation process and produces the compiled HTML report.
