@@ -53,7 +53,10 @@ The user must have:
   - `tidyverse`
 
   - `renv`
+  
+# Package Installation
 
+<<<<<<< HEAD
 # Package Environment and Report Generation
 
 ## Synchronizing the Package Environment
@@ -77,6 +80,15 @@ make report.html
 This command executes the report generation process and produces the compiled HTML report.
 
 Running these commands in order ensures that the required package dependencies are installed before the report is generated.
+=======
+To install the required R packages and synchronize the project environment, open the project in RStudio and run the following command in the R Console:
+
+```r
+renv::restore()
+```
+
+This restores the package versions specified in the project's `renv.lock` file.
+>>>>>>> ba2eab0cdf0f9c67e2edf19a6045dd0cf22432d4
 
 # Config and Report
 
